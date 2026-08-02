@@ -7,12 +7,12 @@ import { cn } from '../utils/cn';
 const categories = ['All', 'Residential', 'Commercial', 'Industrial'];
 
 const gallery = [
-  { id: 1, title: 'Luxury Villa Wiring', category: 'Residential', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2070' },
-  { id: 2, title: 'Office Network Setup', category: 'Commercial', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2069' },
-  { id: 3, title: 'Factory Panel Installation', category: 'Industrial', image: 'https://images.unsplash.com/photo-1581092921461-7031e4bfb83e?auto=format&fit=crop&q=80&w=2070' },
-  { id: 4, title: 'Smart Home Automation', category: 'Residential', image: 'https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=2070' },
-  { id: 5, title: 'Retail Store Lighting', category: 'Commercial', image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&q=80&w=2070' },
-  { id: 6, title: 'Generator Backup System', category: 'Industrial', image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070' },
+  { id: 1, title: 'Luxury Villa Wiring', category: 'Residential', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662875/WhatsApp_Image_2026-08-02_at_2.46.23_PM_1_b6oqsk.jpg' },
+  { id: 2, title: 'Office Network Setup', category: 'Commercial', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662873/WhatsApp_Image_2026-08-02_at_2.46.21_PM_1_ndyhqv.jpg' },
+  { id: 3, title: 'Factory Panel Installation', category: 'Industrial', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662871/WhatsApp_Image_2026-08-02_at_2.46.23_PM_xtmi57.jpg' },
+  { id: 4, title: 'Smart Home Automation', category: 'Residential', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662869/WhatsApp_Image_2026-08-02_at_2.46.21_PM_ny5pe3.jpg' },
+  { id: 5, title: 'Retail Store Lighting', category: 'Commercial', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662870/WhatsApp_Image_2026-08-02_at_2.46.19_PM_1_bxwhym.jpg' },
+  { id: 6, title: 'Generator Backup System', category: 'Industrial', image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662868/WhatsApp_Image_2026-08-02_at_2.46.20_PM_kyon5l.jpg' },
 ];
 
 export function Projects() {

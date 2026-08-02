@@ -76,23 +76,23 @@ export function ContactSection() {
             </div>
 
             <div className="flex flex-col gap-6">
-              <a href="tel:8777539391" className="flex items-center gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
+              <a href="tel:6291541618" className="flex items-center gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                   <Phone className="w-6 h-6 text-primary" />
                 </div>
                 <div>
                   <div className="text-sm text-text-secondary font-medium">Primary Contact</div>
-                  <div className="text-xl font-bold text-text-main group-hover:text-primary transition-colors">8777539391</div>
+                  <div className="text-xl font-bold text-text-main group-hover:text-primary transition-colors">6291541618</div>
                 </div>
               </a>
               
-              <a href="mailto:eservices22@yahoo.com" className="flex items-center gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
+              <a href="mailto:electricalservice2002@gmail.com" className="flex items-center gap-4 p-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                   <Mail className="w-6 h-6 text-primary" />
                 </div>
                 <div>
                   <div className="text-sm text-text-secondary font-medium">Email Address</div>
-                  <div className="text-lg font-bold text-text-main group-hover:text-primary transition-colors truncate">eservices22@yahoo.com</div>
+                  <div className="text-lg font-bold text-text-main group-hover:text-primary transition-colors truncate">electricalservice2002@gmail.com</div>
                 </div>
               </a>
               

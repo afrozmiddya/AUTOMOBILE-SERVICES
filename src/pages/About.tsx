@@ -60,7 +60,7 @@ export function About() {
                 className="relative rounded-3xl overflow-hidden aspect-video lg:aspect-square border border-border-subtle"
               >
                 <img 
-                  src="https://images.unsplash.com/photo-1503949826315-08197779d9e6?auto=format&fit=crop&q=80&w=2070" 
+                  src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662883/WhatsApp_Image_2026-08-02_at_2.46.19_PM_wsmdke.jpg"
                   alt="Our Team at Work" 
                   className="w-full h-full object-cover"
                 />

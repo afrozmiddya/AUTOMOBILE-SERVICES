@@ -41,13 +41,13 @@ export function FAQSection() {
             <p className="text-lg text-text-secondary mb-8">
               Got questions? We've got answers. If you can't find what you're looking for, feel free to contact our support team.
             </p>
-            <a href="tel:8777539391" className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
+            <a href="tel:6291541618" className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl bg-surface border border-border-subtle hover:border-primary/50 transition-colors group">
               <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
                 <span className="text-2xl">📞</span>
               </div>
               <div className="flex flex-col">
                 <span className="text-sm font-semibold text-text-secondary">Still have questions?</span>
-                <span className="text-lg font-bold text-text-main group-hover:text-primary transition-colors">Call 8777539391</span>
+                <span className="text-lg font-bold text-text-main group-hover:text-primary transition-colors">Call 6291541618</span>
               </div>
             </a>
           </div>

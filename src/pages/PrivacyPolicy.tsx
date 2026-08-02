@@ -42,7 +42,7 @@ export function PrivacyPolicy() {
 
           <h2 className="text-2xl font-bold text-text-main mt-8 mb-4">3. Contact Us</h2>
           <p className="mb-4">
-            If you have questions or comments about this notice, you may email us at eservices22@yahoo.com or by post to:
+            If you have questions or comments about this notice, you may email us at electricalservice2002@gmail.com or by post to:
           </p>
           <p className="font-semibold text-text-main">
             Electrical Services<br />

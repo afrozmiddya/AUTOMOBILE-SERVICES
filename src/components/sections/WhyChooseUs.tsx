@@ -41,7 +41,7 @@ export function WhyChooseUs() {
           >
             <div className="relative rounded-3xl overflow-hidden aspect-[4/5] lg:aspect-square border border-border-subtle">
               <img 
-                src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?auto=format&fit=crop&q=80&w=2022" 
+                src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662870/WhatsApp_Image_2026-08-02_at_2.46.19_PM_1_bxwhym.jpg" 
                 alt="Expert Electrician at work" 
                 className="w-full h-full object-cover opacity-80"
               />

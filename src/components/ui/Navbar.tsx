@@ -79,11 +79,11 @@ export function Navbar() {
 
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:8777539391"
+              href="tel:6291541618"
               className="flex items-center gap-2 text-sm font-semibold hover:text-primary transition-colors"
             >
               <Phone className="w-4 h-4 text-primary" />
-              8777539391
+              6291541618
             </a>
             <Link
               to="/contact"
@@ -128,11 +128,11 @@ export function Navbar() {
           ))}
           <div className="mt-8 pt-8 border-t border-border-subtle flex flex-col gap-4">
             <a
-              href="tel:8777539391"
+              href="tel:6291541618"
               className="flex items-center justify-center gap-2 py-4 rounded-xl border border-border-subtle bg-surface/50 font-semibold"
             >
               <Phone className="w-5 h-5 text-primary" />
-              8777539391
+              6291541618
             </a>
             <Link
               to="/contact"

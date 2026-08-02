@@ -22,7 +22,7 @@ export function FloatingActionButtons() {
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
       <a 
-        href="https://wa.me/918777539391" 
+        href="https://wa.me/916291541618" 
         target="_blank" 
         rel="noopener noreferrer"
         className="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-lg hover:scale-110 transition-transform hover:shadow-[#25D366]/50"
@@ -32,7 +32,7 @@ export function FloatingActionButtons() {
       </a>
       
       <a 
-        href="tel:8777539391" 
+        href="tel:6291541618" 
         className="w-12 h-12 rounded-full bg-primary text-white flex md:hidden items-center justify-center shadow-lg hover:scale-110 transition-transform hover:shadow-primary/50"
         aria-label="Call Us"
       >

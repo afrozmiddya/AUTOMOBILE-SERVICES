@@ -91,24 +91,24 @@ export function Footer() {
             <h3 className="text-lg font-heading font-semibold">Contact Us</h3>
             <ul className="flex flex-col gap-4">
               <li>
-                <a href="tel:8777539391" className="flex items-start gap-3 text-text-secondary hover:text-primary transition-colors group">
+                <a href="tel:6291541618" className="flex items-start gap-3 text-text-secondary hover:text-primary transition-colors group">
                   <div className="w-8 h-8 rounded-lg bg-background flex items-center justify-center border border-border-subtle group-hover:border-primary/30 shrink-0">
                     <Phone className="w-4 h-4 text-primary" />
                   </div>
                   <div className="flex flex-col">
                     <span className="text-sm">Call Us Anytime</span>
-                    <span className="font-semibold text-text-main">8777539391</span>
+                    <span className="font-semibold text-text-main">6291541618</span>
                   </div>
                 </a>
               </li>
               <li>
-                <a href="mailto:eservices22@yahoo.com" className="flex items-start gap-3 text-text-secondary hover:text-primary transition-colors group">
+                <a href="mailto:electricalservice2002@gmail.com" className="flex items-start gap-3 text-text-secondary hover:text-primary transition-colors group">
                   <div className="w-8 h-8 rounded-lg bg-background flex items-center justify-center border border-border-subtle group-hover:border-primary/30 shrink-0">
                     <Mail className="w-4 h-4 text-primary" />
                   </div>
                   <div className="flex flex-col">
                     <span className="text-sm">Email Us</span>
-                    <span className="font-semibold text-text-main text-xs sm:text-sm truncate">eservices22@yahoo.com</span>
+                    <span className="font-semibold text-text-main text-xs sm:text-sm truncate">electricalservice2002@gmail.com</span>
                   </div>
                 </a>
               </li>

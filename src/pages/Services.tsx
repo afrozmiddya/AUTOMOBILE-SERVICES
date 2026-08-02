@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
-import { Home, Building2, Zap, ShieldAlert, Settings, Fan, Camera, Cpu } from 'lucide-react';
+import { Home, Building2, Zap, ShieldAlert, Settings, Fan, Camera, Cpu, Server } from 'lucide-react';
 import { Card } from '../components/ui/Card';
 import { Button } from '../components/ui/Button';
 import { Link } from 'react-router-dom';
@@ -11,57 +11,64 @@ const allServices = [
     title: 'House Wiring & Rewiring',
     description: 'Complete end-to-end wiring solutions for new residential constructions and safe rewiring for older homes to meet modern load requirements.',
     icon: Home,
-    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662883/WhatsApp_Image_2026-08-02_at_2.46.19_PM_wsmdke.jpg',
     features: ['Concealed Wiring', 'Modular Switches', 'Circuit Breakers (MCB/RCCB)']
   },
   {
     title: 'Commercial & Industrial Wiring',
     description: 'Heavy-duty electrical infrastructure designed for offices, retail spaces, factories, and warehouses ensuring zero downtime.',
     icon: Building2,
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662877/WhatsApp_Image_2026-08-02_at_2.46.22_PM_koby08.jpg',
     features: ['Three-Phase Wiring', 'Panel Board Setup', 'Server Room Electrics']
   },
   {
     title: 'Emergency Repairs',
     description: '24/7 rapid response team for sudden power outages, short circuits, sparking, and critical electrical hazards.',
     icon: ShieldAlert,
-    image: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=2069',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662874/WhatsApp_Image_2026-08-02_at_2.46.22_PM_1_bgqcor.jpg',
     features: ['Fault Finding', 'Short Circuit Repair', 'Fuse Replacement']
   },
   {
     title: 'Appliance & Fixture Installation',
     description: 'Safe and professional installation of heavy appliances, HVAC units, geysers, and decorative lighting fixtures.',
     icon: Zap,
-    image: 'https://images.unsplash.com/photo-1558442074-3c19857bc1dc?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662876/WhatsApp_Image_2026-08-02_at_2.46.20_PM_1_pe8o3v.jpg',
     features: ['AC Wiring', 'Geyser Setup', 'Chandelier Hanging']
   },
   {
     title: 'Generator & Inverter Setup',
     description: 'Seamless integration of power backup solutions including UPS, Inverters, and heavy-duty Generators for uninterrupted power supply.',
     icon: Cpu,
-    image: 'https://images.unsplash.com/photo-1533022131927-4f4de1f278d6?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662875/WhatsApp_Image_2026-08-02_at_2.46.23_PM_1_b6oqsk.jpg',
     features: ['Battery Maintenance', 'Auto Changeover Switch', 'Load Balancing']
   },
   {
     title: 'CCTV & Security Wiring',
     description: 'Structured cabling for CCTV cameras, biometric access control systems, and smart home security integrations.',
     icon: Camera,
-    image: 'https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=2066',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662873/WhatsApp_Image_2026-08-02_at_2.46.21_PM_1_ndyhqv.jpg',
     features: ['PoE Cabling', 'DVR Setup', 'Concealed Routing']
   },
   {
     title: 'Fan & Motor Repair',
     description: 'Expert repair, rewinding, and maintenance of ceiling fans, exhaust fans, and water pump motors.',
     icon: Fan,
-    image: 'https://images.unsplash.com/photo-1631481546738-9cb520f9c264?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662871/WhatsApp_Image_2026-08-02_at_2.46.23_PM_xtmi57.jpg',
     features: ['Coil Rewinding', 'Bearing Replacement', 'Pump Servicing']
   },
   {
     title: 'Maintenance & AMC',
     description: 'Preventative electrical maintenance contracts for housing societies and commercial buildings to prevent costly breakdowns.',
     icon: Settings,
-    image: 'https://images.unsplash.com/photo-1580982327559-c1202864ee05?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662869/WhatsApp_Image_2026-08-02_at_2.46.21_PM_ny5pe3.jpg',
     features: ['Periodic Inspections', 'Load Testing', 'Safety Audits']
+  },
+  {
+    title: 'Networking & Cabling',
+    description: 'Structured network cabling, LAN setup, and Wi-Fi access point installation for seamless connectivity.',
+    icon: Server,
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662870/WhatsApp_Image_2026-08-02_at_2.46.19_PM_1_bxwhym.jpg',
+    features: ['LAN/WAN Cabling', 'Server Rack Setup', 'Router Configuration']
   }
 ];
 
@@ -98,7 +105,7 @@ export function Services() {
         {/* Services Grid */}
         <section className="pt-16">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+            <div className="grid md:grid-cols-2 gap-8 lg:gap-12 lg:grid-cols-3">
               {allServices.map((service, index) => (
                 <motion.div
                   key={service.title}

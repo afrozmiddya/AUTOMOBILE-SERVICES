@@ -9,25 +9,25 @@ const services = [
     title: 'House Wiring',
     description: 'Complete electrical wiring solutions for new homes and renovations with safety guaranteed.',
     icon: Home,
-    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=2070'
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662883/WhatsApp_Image_2026-08-02_at_2.46.19_PM_wsmdke.jpg'
   },
   {
     title: 'Commercial Wiring',
     description: 'Scalable electrical infrastructure for offices, retail stores, and commercial complexes.',
     icon: Building2,
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=2070'
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662877/WhatsApp_Image_2026-08-02_at_2.46.22_PM_koby08.jpg'
   },
   {
     title: 'Emergency Repair',
     description: '24/7 rapid response for short circuits, power outages, and critical electrical failures.',
     icon: ShieldAlert,
-    image: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&q=80&w=2069'
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662874/WhatsApp_Image_2026-08-02_at_2.46.22_PM_1_bgqcor.jpg'
   },
   {
     title: 'Appliance Installation',
     description: 'Professional setup for ACs, Geysers, Ceiling Fans, and heavy electrical appliances.',
     icon: Zap,
-    image: 'https://images.unsplash.com/photo-1558442074-3c19857bc1dc?auto=format&fit=crop&q=80&w=2070'
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662876/WhatsApp_Image_2026-08-02_at_2.46.20_PM_1_pe8o3v.jpg'
   }
 ];
 

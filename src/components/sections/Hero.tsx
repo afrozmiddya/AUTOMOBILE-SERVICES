@@ -65,13 +65,13 @@ export function Hero() {
             </p>
             
             <div className="flex flex-wrap items-center gap-4 pt-4">
-              <a href="tel:8777539391">
+              <a href="tel:6291541618">
                 <Button size="lg" className="gap-2">
                   <Phone className="w-5 h-5" />
                   Call Now
                 </Button>
               </a>
-              <a href="https://wa.me/918777539391" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/916291541618" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" variant="secondary" className="gap-2 border-accent/30 hover:border-accent/60">
                   <MessageCircle className="w-5 h-5 text-accent" />
                   WhatsApp
@@ -116,7 +116,7 @@ export function Hero() {
                 style={{ transform: "translateZ(30px)" }}
               >
                 <img 
-                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop"
+                  src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662923/74af4dfa-091a-4ecf-989b-37b527170171.png"
                   alt="Professional Electrician"
                   className="w-full h-full object-cover mix-blend-overlay opacity-80"
                 />
