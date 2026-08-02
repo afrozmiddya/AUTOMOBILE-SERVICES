@@ -39,35 +39,35 @@ const allServices = [
     title: 'Generator & Inverter Setup',
     description: 'Seamless integration of power backup solutions including UPS, Inverters, and heavy-duty Generators for uninterrupted power supply.',
     icon: Cpu,
-    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662875/WhatsApp_Image_2026-08-02_at_2.46.23_PM_1_b6oqsk.jpg',
+    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070',
     features: ['Battery Maintenance', 'Auto Changeover Switch', 'Load Balancing']
   },
   {
     title: 'CCTV & Security Wiring',
     description: 'Structured cabling for CCTV cameras, biometric access control systems, and smart home security integrations.',
     icon: Camera,
-    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662873/WhatsApp_Image_2026-08-02_at_2.46.21_PM_1_ndyhqv.jpg',
+    image: 'https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=2066',
     features: ['PoE Cabling', 'DVR Setup', 'Concealed Routing']
   },
   {
     title: 'Fan & Motor Repair',
     description: 'Expert repair, rewinding, and maintenance of ceiling fans, exhaust fans, and water pump motors.',
     icon: Fan,
-    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662871/WhatsApp_Image_2026-08-02_at_2.46.23_PM_xtmi57.jpg',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785669027/65f1a393-db98-4664-999f-0e266aee50c5_sbcmhm.jpg',
     features: ['Coil Rewinding', 'Bearing Replacement', 'Pump Servicing']
   },
   {
     title: 'Maintenance & AMC',
     description: 'Preventative electrical maintenance contracts for housing societies and commercial buildings to prevent costly breakdowns.',
     icon: Settings,
-    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662869/WhatsApp_Image_2026-08-02_at_2.46.21_PM_ny5pe3.jpg',
+    image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop',
     features: ['Periodic Inspections', 'Load Testing', 'Safety Audits']
   },
   {
     title: 'Networking & Cabling',
     description: 'Structured network cabling, LAN setup, and Wi-Fi access point installation for seamless connectivity.',
     icon: Server,
-    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662870/WhatsApp_Image_2026-08-02_at_2.46.19_PM_1_bxwhym.jpg',
+    image: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=2070',
     features: ['LAN/WAN Cabling', 'Server Rack Setup', 'Router Configuration']
   }
 ];
