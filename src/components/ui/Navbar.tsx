@@ -45,7 +45,7 @@ export function Navbar() {
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3 group">
             <img 
-              src="/logo.png" 
+              src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785734754/logo_gqpfce.png" 
               alt="Electrical Services Logo" 
               className="w-15 h-15 object-contain transition-transform duration-300 group-hover:scale-105"
             />

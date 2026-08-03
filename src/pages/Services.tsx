@@ -36,10 +36,11 @@ const allServices = [
     features: ['AC Wiring', 'Geyser Setup', 'Chandelier Hanging']
   },
   {
-    title: 'Generator & Inverter Setup',
+    title: 'DG and Inverter Setup',
     description: 'Seamless integration of power backup solutions including UPS, Inverters, and heavy-duty Generators for uninterrupted power supply.',
     icon: Cpu,
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=2070',
+    image: 'https://res.cloudinary.com/dz0xmodpo/image/upload/v1785727371/b2058106-177a-4dad-bf03-4c10addef725_jvoqjj.jpg',
+    imagePosition: 'object-left',
     features: ['Battery Maintenance', 'Auto Changeover Switch', 'Load Balancing']
   },
   {
@@ -119,7 +120,7 @@ export function Services() {
                       <img 
                         src={service.image} 
                         alt={service.title} 
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100"
+                        className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100 ${service.imagePosition || 'object-center'}`}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t sm:bg-gradient-to-r from-surface to-transparent sm:to-transparent/20" />
                     </div>
