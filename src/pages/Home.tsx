@@ -1,20 +1,26 @@
-import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Hero } from '../components/sections/Hero';
 import { TrustBar } from '../components/sections/TrustBar';
 import { ServicesSummary } from '../components/sections/ServicesSummary';
 import { WhyChooseUs } from '../components/sections/WhyChooseUs';
 import { WorkProcess } from '../components/sections/WorkProcess';
-import { GoogleReviews } from '../components/sections/GoogleReviews';
+import { WorkshopGallery } from '../components/sections/WorkshopGallery';
+import { ServiceCategories } from '../components/sections/ServiceCategories';
+import { CaseStudies } from '../components/sections/CaseStudies';
+import { ReviewsSection } from '../components/sections/ReviewsSection';
 import { FAQSection } from '../components/sections/FAQSection';
+import { FinalCTA } from '../components/sections/FinalCTA';
 import { ContactSection } from '../components/sections/ContactSection';
+import { seoConfig } from '../data/seo';
 
-export function Home() {
+export const Home = () => {
+  const seo = seoConfig['/'];
+
   return (
     <>
       <Helmet>
-        <title>Electrical Services Kolkata | 24x7 Emergency Electrician</title>
-        <meta name="description" content="Premium electrical services in Kolkata. House wiring, commercial contractors, and 24x7 emergency repairs. Certified professionals, upfront pricing." />
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
       </Helmet>
       
       <div className="flex flex-col w-full">
@@ -23,10 +29,14 @@ export function Home() {
         <ServicesSummary />
         <WhyChooseUs />
         <WorkProcess />
-        <GoogleReviews />
+        <WorkshopGallery />
+        <ServiceCategories />
+        <CaseStudies />
+        <ReviewsSection />
         <FAQSection />
+        <FinalCTA />
         <ContactSection />
       </div>
     </>
   );
-}
+};

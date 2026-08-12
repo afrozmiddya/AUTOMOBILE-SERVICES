@@ -1,29 +1,50 @@
-import React from 'react';
-import { CheckCircle2 } from 'lucide-react';
+import { SearchCheck, MessageCircle, Wrench, MapPin } from 'lucide-react';
 
-const trustIndicators = [
-  'Licensed Electricians',
-  'Emergency Service',
-  'Verified Business',
-  'Affordable Pricing',
-  'Google Rated',
-  'Same Day Service'
+const trustItems = [
+  {
+    icon: SearchCheck,
+    title: 'Clear Diagnosis',
+    description: 'Understand the problem before deciding what to do next.',
+  },
+  {
+    icon: MessageCircle,
+    title: 'Straightforward Communication',
+    description: 'Know what needs attention and why.',
+  },
+  {
+    icon: Wrench,
+    title: 'Quality-Focused Work',
+    description: 'Careful service focused on doing the job properly.',
+  },
+  {
+    icon: MapPin,
+    title: 'Local Workshop',
+    description: 'Conveniently located for customers in Kolkata.',
+  },
 ];
 
-export function TrustBar() {
+export const TrustBar = () => {
   return (
-    <section className="border-y border-border-subtle bg-surface/30 overflow-hidden py-6">
-      <div className="flex w-max animate-marquee hover:[animation-play-state:paused] gap-8 md:gap-16 px-4">
-        {[...trustIndicators, ...trustIndicators, ...trustIndicators, ...trustIndicators].map((indicator, index) => (
-          <div
-            key={`${indicator}-${index}`}
-            className="flex items-center gap-2 shrink-0"
-          >
-            <CheckCircle2 className="w-5 h-5 text-accent" />
-            <span className="font-medium text-sm md:text-base text-text-main whitespace-nowrap">{indicator}</span>
-          </div>
-        ))}
+    <section className="bg-surface border-y border-border-subtle py-12">
+      <div className="container-default">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {trustItems.map((item, index) => (
+            <div key={index} className="flex flex-col items-start gap-4">
+              <div className="w-12 h-12 rounded-xl bg-primary-soft flex items-center justify-center text-primary">
+                <item.icon size={24} strokeWidth={2} />
+              </div>
+              <div>
+                <h3 className="font-heading font-semibold text-text-main text-lg mb-2">
+                  {item.title}
+                </h3>
+                <p className="text-text-secondary text-sm leading-relaxed">
+                  {item.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
-}
+};

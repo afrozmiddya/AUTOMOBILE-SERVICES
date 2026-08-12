@@ -1,111 +1,87 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { ShieldCheck, Clock, Award, Users } from 'lucide-react';
-import { AnimatedCounter } from '../ui/AnimatedCounter';
+import { CheckCircle2 } from 'lucide-react';
 
 const reasons = [
   {
-    title: 'Certified Professionals',
-    description: 'Our electricians are fully licensed, insured, and undergo rigorous training.',
-    icon: ShieldCheck,
+    title: 'PROPER DIAGNOSIS',
+    description: 'We start by understanding the vehicle\'s symptoms and identifying the issue that needs attention.'
   },
   {
-    title: 'Transparent Pricing',
-    description: 'No hidden fees. We provide upfront estimates before starting any work.',
-    icon: Award,
+    title: 'CLEAR COMMUNICATION',
+    description: 'We explain the work in straightforward language instead of hiding behind technical terms.'
   },
   {
-    title: 'Punctual Service',
-    description: 'We respect your time. Our team arrives on schedule and completes work efficiently.',
-    icon: Clock,
+    title: 'CAREFUL WORKMANSHIP',
+    description: 'Every service should be approached with attention to the vehicle and the actual problem.'
   },
   {
-    title: 'Customer Satisfaction',
-    description: 'Your safety and satisfaction are our top priorities. We guarantee our workmanship.',
-    icon: Users,
+    title: 'CUSTOMER-FIRST SERVICE',
+    description: 'Our goal is not simply to complete a job. It is to give you a clear and dependable service experience.'
   }
 ];
 
-export function WhyChooseUs() {
+export const WhyChooseUs = () => {
   return (
-    <section className="py-24 bg-surface/30 relative">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
-            transition={{ duration: 0.8 }}
-            className="relative"
-          >
-            <div className="relative rounded-3xl overflow-hidden aspect-[4/5] lg:aspect-square border border-border-subtle">
-              <img 
-                src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662870/WhatsApp_Image_2026-08-02_at_2.46.19_PM_1_bxwhym.jpg" 
-                alt="Expert Electrician at work" 
-                className="w-full h-full object-cover opacity-80"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent" />
-              
-              <div className="absolute bottom-8 left-8 right-8">
-                <div className="bg-surface/90 backdrop-blur-md p-6 rounded-2xl border border-border-subtle shadow-xl flex items-center justify-around">
-                  <div className="text-center">
-                    <div className="text-3xl font-heading font-bold text-primary flex items-center justify-center">
-                      <AnimatedCounter value={10} />+
-                    </div>
-                    <div className="text-sm text-text-secondary mt-1">Years Exp.</div>
-                  </div>
-                  <div className="w-px h-12 bg-border-subtle" />
-                  <div className="text-center">
-                    <div className="text-3xl font-heading font-bold text-primary flex items-center justify-center">
-                      <AnimatedCounter value={99} />%
-                    </div>
-                    <div className="text-sm text-text-secondary mt-1">Guaranteed</div>
-                  </div>
-                </div>
-              </div>
+    <section className="section-padding bg-surface-elevated">
+      <div className="container-default">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface border border-border-subtle mb-6">
+              <span className="text-xs font-semibold tracking-wider uppercase text-text-secondary">
+                WHY AUTOMOBILE SERVICES
+              </span>
             </div>
             
-            {/* Decorative elements */}
-            <div className="absolute -top-6 -left-6 w-24 h-24 bg-primary/20 rounded-full blur-2xl -z-10" />
-            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/20 rounded-full blur-3xl -z-10" />
-          </motion.div>
-
-          <div className="flex flex-col gap-10">
-            <div>
-              <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6 leading-tight">
-                Why Kolkata Chooses <br/>
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Our Services</span>
-              </h2>
-              <p className="text-lg text-text-secondary">
-                We combine technical expertise with exceptional customer service to deliver the highest standard of electrical work in the city.
-              </p>
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-8">
-              {reasons.map((reason, index) => (
-                <motion.div
-                  key={reason.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1, duration: 0.5 }}
-                  className="flex flex-col gap-4"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/20">
-                    <reason.icon className="w-6 h-6 text-primary" />
-                  </div>
+            <h2 className="heading-section mb-6">
+              Your Vehicle Deserves More Than a Quick Fix.
+            </h2>
+            
+            <p className="text-lg text-text-secondary mb-10 leading-relaxed">
+              A good repair starts with understanding the problem. We focus on proper inspection, clear communication and careful service so you know what is being worked on before the work moves forward.
+            </p>
+            
+            <div className="flex flex-col gap-6">
+              {reasons.map((reason, idx) => (
+                <div key={idx} className="flex items-start gap-4">
+                  <CheckCircle2 size={24} className="text-primary shrink-0 mt-0.5" />
                   <div>
-                    <h3 className="text-lg font-heading font-bold mb-2">{reason.title}</h3>
-                    <p className="text-sm text-text-secondary leading-relaxed">{reason.description}</p>
+                    <h3 className="font-heading font-semibold text-text-main mb-1 tracking-wide">
+                      {reason.title}
+                    </h3>
+                    <p className="text-text-secondary text-sm leading-relaxed">
+                      {reason.description}
+                    </p>
                   </div>
-                </motion.div>
+                </div>
               ))}
             </div>
           </div>
-
+          
+          <div className="relative">
+            <div className="aspect-[4/5] rounded-3xl overflow-hidden">
+              <img
+                src="/images/workshop/automobile-services-inspection.webp"
+                alt="Automobile Services Workshop Inspection"
+                className="w-full h-full object-cover"
+                onError={(e) => {
+                  const target = e.target as HTMLImageElement;
+                  target.src = 'https://images.unsplash.com/photo-1503375894101-209b55eb8431?auto=format&fit=crop&q=80';
+                }}
+              />
+            </div>
+            <div className="absolute -bottom-8 -left-8 bg-surface p-6 rounded-2xl border border-border-subtle shadow-xl max-w-xs hidden md:block">
+              <div className="flex items-center gap-4 mb-2">
+                <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+                  <span className="font-heading font-bold text-xl text-primary">100%</span>
+                </div>
+                <div>
+                  <h4 className="font-bold text-text-main">Transparent</h4>
+                  <p className="text-xs text-text-secondary">Service Experience</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   );
-}
+};

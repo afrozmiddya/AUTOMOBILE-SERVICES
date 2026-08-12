@@ -1,18 +1,33 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-sans: 'Inter', sans-serif;
   --font-heading: 'Space Grotesk', sans-serif;
 
-  --color-primary: #3B82F6;
-  --color-accent: #22C55E;
-  --color-background: #09090B;
-  --color-surface: #18181B;
-  --color-text-main: #FFFFFF;
-  --color-text-secondary: #A1A1AA;
-  --color-border-subtle: rgba(255, 255, 255, 0.1);
+  /* Color System */
+  --color-background: #090A0B;
+  --color-background-secondary: #101214;
+  --color-surface: #16181B;
+  --color-surface-elevated: #1C1F23;
+  
+  --color-border-subtle: #292D32;
+  --color-border-strong: #3A3F46;
+  
+  --color-text-main: #F5F5F5;
+  --color-text-secondary: #B5BAC2;
+  --color-text-muted: #777E87;
+  
+  --color-primary: #E53935;
+  --color-primary-hover: #FF4A45;
+  --color-primary-soft: #3A1515;
+  
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
 
+  /* Spacing Scale override for some custom variables if needed, though Tailwind 4 uses standard rems */
+  
   --animate-fade-in-up: fade-in-up 0.8s ease-out forwards;
   --animate-fade-in: fade-in 0.8s ease-out forwards;
   --animate-marquee: marquee 120s linear infinite;
@@ -35,12 +50,8 @@
 }
 
 @keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 :root {
@@ -76,6 +87,25 @@ html.lenis, html.lenis body {
   pointer-events: none;
 }
 
-.glass-card {
-  @apply bg-surface/80 backdrop-blur-md border border-border-subtle rounded-2xl;
+/* Custom Component Utilities */
+@layer utilities {
+  .section-padding {
+    @apply py-14 md:py-24 lg:py-32; /* Using standard spacing: 56px, 96px, 128px */
+  }
+  
+  .container-default {
+    @apply max-w-[1280px] mx-auto px-5 md:px-6 lg:px-8;
+  }
+  
+  .glass-card {
+    @apply bg-surface/80 backdrop-blur-md border border-border-subtle rounded-2xl;
+  }
+  
+  .heading-hero {
+    @apply font-heading font-bold text-[40px] leading-[1.1] md:text-[56px] lg:text-[64px];
+  }
+  
+  .heading-section {
+    @apply font-heading font-bold text-3xl md:text-4xl lg:text-5xl;
+  }
 }

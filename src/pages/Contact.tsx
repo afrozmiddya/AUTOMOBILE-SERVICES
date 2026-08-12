@@ -1,18 +1,32 @@
-import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { seoConfig } from '../data/seo';
 import { ContactSection } from '../components/sections/ContactSection';
+import { FAQSection } from '../components/sections/FAQSection';
 
-export function Contact() {
+export const Contact = () => {
+  const seo = seoConfig['/contact'];
+
   return (
     <>
       <Helmet>
-        <title>Contact Us | Electrical Services Kolkata</title>
-        <meta name="description" content="Contact our expert electricians in Kolkata for a free quote or emergency repairs. Call us at 6291541618 or fill out our contact form." />
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
       </Helmet>
 
-      <div className="flex flex-col w-full pt-16 min-h-screen">
-        <ContactSection />
+      <div className="pt-20 pb-8 bg-background">
+        <div className="container-default text-center max-w-3xl mx-auto">
+          <h1 className="heading-hero mb-6">Contact Automobile Services</h1>
+          <p className="text-xl text-text-secondary leading-relaxed">
+            Get in touch for appointments, estimates, or to discuss your vehicle's issues.
+          </p>
+        </div>
+      </div>
+
+      <ContactSection />
+      
+      <div className="border-t border-border-subtle">
+        <FAQSection />
       </div>
     </>
   );
-}
+};

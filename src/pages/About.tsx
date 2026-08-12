@@ -1,110 +1,84 @@
-import React from 'react';
 import { Helmet } from 'react-helmet-async';
-import { motion } from 'framer-motion';
-import { Shield, Users, Target, Zap } from 'lucide-react';
-import { WhyChooseUs } from '../components/sections/WhyChooseUs';
+import { seoConfig } from '../data/seo';
+import { FinalCTA } from '../components/sections/FinalCTA';
+import { CheckCircle2 } from 'lucide-react';
 
-export function About() {
+export const About = () => {
+  const seo = seoConfig['/about'];
+
   return (
     <>
       <Helmet>
-        <title>About Us | Electrical Services Kolkata</title>
-        <meta name="description" content="Learn about our 15+ years of experience providing top-tier electrical services in Kolkata. Our mission, values, and expert team." />
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
       </Helmet>
 
-      <div className="flex flex-col w-full">
-        {/* Page Header */}
-        <section className="pt-32 pb-16 bg-surface/30 border-b border-border-subtle relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 blur-[100px] rounded-full" />
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="max-w-3xl"
-            >
-              <h1 className="text-4xl md:text-6xl font-heading font-bold mb-6">
-                Setting the Standard for <span className="text-primary">Electrical Excellence</span> in Kolkata
-              </h1>
-              <p className="text-lg text-text-secondary">
-                For over 15 years, we have been the trusted electrical partner for thousands of homes and businesses across the city.
-              </p>
-            </motion.div>
-          </div>
-        </section>
+      {/* Hero */}
+      <div className="pt-20 pb-12 bg-surface border-b border-border-subtle">
+        <div className="container-default text-center max-w-3xl mx-auto">
+          <h1 className="heading-hero mb-6">About Automobile Services</h1>
+          <p className="text-xl text-text-secondary leading-relaxed">
+            Automobile Services is a local automobile service and repair business focused on helping car owners maintain, diagnose and repair their vehicles.
+          </p>
+        </div>
+      </div>
 
-        {/* Our Story */}
-        <section className="py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                className="space-y-6 text-text-secondary leading-relaxed"
-              >
-                <h2 className="text-3xl font-heading font-bold text-text-main">Our Story</h2>
+      <section className="section-padding bg-background">
+        <div className="container-default">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div>
+              <h2 className="heading-section mb-6">We Believe Good Service Starts With Understanding the Problem.</h2>
+              <div className="text-lg text-text-secondary leading-relaxed flex flex-col gap-6">
                 <p>
-                  What started as a small, family-owned electrical repair service in South Kolkata has grown into one of the city's most reliable and comprehensive electrical contracting firms.
+                  Vehicle problems are not always straightforward. That's why our approach begins with understanding the symptoms, inspecting the vehicle and communicating what needs attention.
                 </p>
                 <p>
-                  We recognized early on that the industry lacked a core element: <strong className="text-text-main">professionalism and transparency</strong>. Too often, customers were left in the dark about pricing, faced with unreliable technicians, and dealt with substandard safety practices.
+                  Too often, car owners are left in the dark about what is actually being done to their vehicles. At Automobile Services, we prioritize clear communication over confusing technical jargon. Before any repair begins, we ensure you understand the diagnosis and the estimated cost.
                 </p>
-                <p>
-                  We set out to change that. Today, our team consists of fully certified, highly trained professionals who treat every project—whether it's fixing a single switch or wiring a multi-story commercial building—with the exact same level of dedication and rigorous safety standards.
-                </p>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                className="relative rounded-3xl overflow-hidden aspect-video lg:aspect-square border border-border-subtle"
-              >
-                <img 
-                  src="https://res.cloudinary.com/dz0xmodpo/image/upload/v1785662883/WhatsApp_Image_2026-08-02_at_2.46.19_PM_wsmdke.jpg"
-                  alt="Our Team at Work" 
-                  className="w-full h-full object-cover"
-                />
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        {/* Core Values */}
-        <section className="py-24 bg-surface/50">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="text-3xl font-heading font-bold mb-4">Our Core Values</h2>
-              <p className="text-text-secondary">The principles that guide everything we do.</p>
+                
+                <ul className="flex flex-col gap-4 mt-4">
+                  {[
+                    'Locally owned and operated in Kolkata',
+                    'Focus on physical inspection and accurate diagnosis',
+                    'Clear explanation of all required work',
+                    'Practical and reliable service solutions'
+                  ].map((item, idx) => (
+                    <li key={idx} className="flex items-center gap-3 text-text-main">
+                      <CheckCircle2 size={20} className="text-primary" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
             
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[
-                { title: 'Safety First', icon: Shield, desc: 'We never compromise on safety protocols. Every job is executed to meet strict electrical codes.' },
-                { title: 'Customer Focus', icon: Users, desc: 'Clear communication, respectful service, and a commitment to your complete satisfaction.' },
-                { title: 'Precision', icon: Target, desc: 'Meticulous attention to detail ensures our work is durable, efficient, and reliable.' },
-                { title: 'Innovation', icon: Zap, desc: 'Staying updated with the latest electrical technologies and energy-efficient solutions.' },
-              ].map((value, i) => (
-                <motion.div 
-                  key={i}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: i * 0.1 }}
-                  className="bg-background p-8 rounded-2xl border border-border-subtle hover:border-primary/50 transition-colors"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
-                    <value.icon className="w-6 h-6 text-primary" />
-                  </div>
-                  <h3 className="text-xl font-heading font-bold mb-3">{value.title}</h3>
-                  <p className="text-sm text-text-secondary leading-relaxed">{value.desc}</p>
-                </motion.div>
-              ))}
+            <div className="grid grid-cols-2 gap-4">
+              <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-surface mt-8">
+                <img 
+                  src="/images/team/automobile-services-team-1.webp" 
+                  alt="Automobile Services Team"
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1635835922380-4cf89d6fa33c?auto=format&fit=crop&q=80';
+                  }}
+                />
+              </div>
+              <div className="aspect-[4/5] rounded-3xl overflow-hidden bg-surface">
+                <img 
+                  src="/images/team/automobile-services-team-2.webp" 
+                  alt="Automobile Services Workshop"
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    (e.target as HTMLImageElement).src = 'https://images.unsplash.com/photo-1599256621730-535171e2898c?auto=format&fit=crop&q=80';
+                  }}
+                />
+              </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <WhyChooseUs />
-      </div>
+      <FinalCTA />
     </>
   );
-}
+};
